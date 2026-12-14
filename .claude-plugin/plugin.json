@@ -1,14 +1,11 @@
 {
-  "name": "m97-aeo-checklist",
-  "displayName": "AEO Checklist",
-  "version": "1.0.0",
-  "description": "Audits a website for AI search readiness, then drafts answer blocks, FAQs, schema and a robots.txt for owner review. Read-only, nothing is published automatically.",
   "author": {
-    "name": "Mustafa Morkas",
-    "url": "https://github.com/mmsample97"
+    "name": "Mustafa Morkas"
   },
+  "description": "Audits a website for AI search readiness, then drafts answer blocks, FAQs, schema and a robots.txt for owner review. Read-only, nothing is published automatically.",
+  "displayName": "AEO Checklist",
+  "documentationUrl": "https://github.com/mmsample97/aeo-checklist",
   "homepage": "https://github.com/mmsample97/aeo-checklist",
-  "license": "MIT",
   "keywords": [
     "aeo",
     "answer-engine-optimization",
@@ -19,9 +16,11 @@
     "website-audit",
     "checklist"
   ],
-  "privacyPolicyUrl": "https://github.com/mmsample97/aeo-checklist#data-handling",
+  "license": "MIT",
+  "name": "m97-aeo-checklist",
   "repository": "https://github.com/mmsample97/aeo-checklist",
+  "version": "1.0.0",
+  "privacyPolicyUrl": "https://github.com/mmsample97/aeo-checklist#data-handling",
   "supportUrl": "https://github.com/mmsample97/aeo-checklist/issues",
-  "termsOfServiceUrl": "https://github.com/mmsample97/aeo-checklist/blob/main/LICENSE",
-  "documentation": "https://github.com/mmsample97/aeo-checklist"
+  "termsOfServiceUrl": "https://github.com/mmsample97/aeo-checklist/blob/main/LICENSE"
 }
