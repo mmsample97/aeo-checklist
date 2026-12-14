@@ -1,63 +1,22 @@
-> Free version, here on GitHub: Check only. It tells you what is wrong, you fix it yourself.
->
-> Paid version, ready fix kit: Same check, PLUS the fix ready to use. Templates, examples, and a client ready report. You do not start from zero.
->
-> Get the paid version here:
->
-> - Paid version on Agensi: https://www.agensi.io/skills/aeo-checklist
-> - Paid version on PromptBase: https://promptbase.com/skill/aeo-checklist
-
----
-
 # AEO Checklist
 
-A skill that audits a website for AI search readiness, then creates drafts for the owner to review.
+AEO Checklist audits a website for AI search readiness (Answer Engine Optimization), then drafts answer blocks, FAQs, schema, and a robots.txt for the owner to review. It helps make a site easier for AI search tools to read, understand, and quote, without publishing anything by itself.
 
-AEO means Answer Engine Optimization. In simple words, it makes a website easy for AI search tools, like ChatGPT, Gemini, and Perplexity, to read, understand, and quote answers from. It is not only Google search.
+## Example prompts
 
-## What it does
+- "Check my website for AI search readiness and tell me what is missing."
+- "Draft answer blocks and FAQs for my services page for my review."
+- "Check whether AI search tools can read my site, and draft a robots.txt if needed."
 
-First, it audits the site, in 8 checks:
-1. Robots and AI crawlers
-2. Rendering and readable content
-3. Clear answers
-4. FAQ
-5. Structured data, also called schema
-6. Titles, descriptions, and headings
-7. Trust and contact facts
-8. Plain language
+## Limits
 
-Then, for the points that are missing, it creates drafts for owner review:
-- Short answer blocks for each main service or product
-- FAQ questions and answers
-- A schema.org draft that matches only confirmed page content
-- A robots.txt draft, with a choice for AI crawlers, allow or block
+This plugin is read-only guidance. It does not publish, edit, or deploy your website, does not guarantee that any AI tool will quote your site, and never invents reviews, prices, partners, or facts. Drafts stay drafts until the owner approves them. Do not paste passwords, API keys, or other secrets into the chat; redact them first if a page or file contains them.
 
-Nothing is published live automatically. Every draft is marked DRAFT, NOT LIVE, and needs owner approval first.
+## Data handling
 
-## What it does not promise
+This plugin is instructions only. It collects no data, stores no data, and sends nothing to outside services. Anything you share is handled by the AI assistant you are already using, under that assistant's own terms.
 
-It does not guarantee that an AI tool will quote the site, rank the site, or send traffic. It makes the site ready, and improves its chance of being quoted.
+## Optional paid version
 
-It never invents prices, services, partners, reviews, or facts. Unconfirmed facts are marked "Needs owner confirmation" and left out of the draft.
-
-## Who can use it
-
-This skill works with any AI agent that can read a SKILL.md file, including Claude, Copilot, Cursor, Gemini, ChatGPT, DeepSeek, Hermes, OpenClaw, Perplexity, and other AI tools.
-
-How you use it depends on your tool:
-- Coding agents: save the skill in your skills folder, then ask your agent to use it.
-- Chat tools: paste the SKILL.md file into chat, then ask your agent to use it.
-- Other agent tools: put the file where your agent reads skills from, then ask it to use it.
-
-You can get this skill by downloading this repo, downloading the zip, copy-pasting the SKILL.md file, or uploading the file to your AI tool. Uploading a screenshot of the skill is a fallback only, not the main way, because text in a screenshot can be cut off or misread.
-
-## Files
-
-- SKILL.md: the instructions your AI agent follows
-- README.md: this explanation
-- LICENSE: MIT licence
-
-## Status
-
-Day 2 of a 13 day skill series. Original wording, built for any AI agent, not for one tool only.
+- Agensi: https://www.agensi.io/skills/aeo-checklist
+- PromptBase: https://promptbase.com/skill/aeo-checklist
